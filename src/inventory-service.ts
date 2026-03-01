@@ -1,5 +1,5 @@
 import { randomUUID } from "crypto";
-import { redisClient } from "./utils/redis.js";
+import { redisClient } from "./config/redis.js";
 
 const RESERVATION_TTL_SECONDS = 900; // 15 minutes
 
