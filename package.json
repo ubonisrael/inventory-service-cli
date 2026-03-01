@@ -6,6 +6,9 @@
   "author": "",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "my-inventory-cli": "./dist/index.js"
+  },
   "scripts": {
     "start": "node dist/cli.js",
     "build": "tsc",
